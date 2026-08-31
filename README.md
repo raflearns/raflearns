@@ -73,8 +73,13 @@
 <!-- Badges -->
 <h3 align="left">🏆 Certifications & Badges</h3>
 <p align="left">
+  <!-- First Badge -->
   <a href="https://www.credly.com/badges/65f3e82d-689d-466f-bca7-fa9765424b09/public_url" target="_blank">
-    <!-- Replace the src link below with your badge's image address -->
-    <img src="https://images.credly.com/size/110x110/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" alt="Credly Badge" width="130" />
+    <img src="https://images.credly.com/size/110x110/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" alt="Credly Badge" width="130" style="margin-right: 10px;" />
+  </a>
+  
+  <!-- Second Badge -->
+  <a href="https://www.credly.com/badges/db68446a-125b-43aa-836f-4bb1e7d74125/public_url" target="_blank">
+    <img src="https://images.credly.com/size/110x110/images/09b6d58c-763a-4b40-aea1-787d8f46bbcd/Intro2PT.png" alt="Credly Badge" width="130" />
   </a>
 </p>
