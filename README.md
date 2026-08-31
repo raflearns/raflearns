@@ -73,4 +73,4 @@
 
 <h3>
   <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="65f3e82d-689d-466f-bca7-fa9765424b09" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
-</h2>
+</h3>
