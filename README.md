@@ -9,7 +9,7 @@
 
 <br/>
 
-<h3 align="left">🛠️ Languages and Tools</h3>
+<h3 align="left"> Languages and Tools</h3>
 <p align="left"> 
   <!-- Linux -->
   <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> 
@@ -70,7 +70,11 @@
     <img src="https://img.icons8.com/color/48/gmail-new.png" alt="Gmail" height="30" width="40" />
   </a>
 </p>
-
-<h3>
-  <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="65f3e82d-689d-466f-bca7-fa9765424b09" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
-</h3>
+<!-- Badges -->
+<h3 align="left">🏆 Certifications & Badges</h3>
+<p align="left">
+  <a href="https://www.credly.com/badges/65f3e82d-689d-466f-bca7-fa9765424b09/public_url" target="_blank">
+    <!-- Replace the src link below with your badge's image address -->
+    <img src="https://images.credly.com/size/110x110/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" alt="Credly Badge" width="130" />
+  </a>
+</p>
