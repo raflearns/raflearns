@@ -70,16 +70,41 @@
     <img src="https://img.icons8.com/color/48/gmail-new.png" alt="Gmail" height="30" width="40" />
   </a>
 </p>
+<!-- Competitions -->
+<h3 align="left">🚩 CTF Competitions</h3>
+<ul>
+  <li><b>1st Runner-up</b> · INFOTECH ’26 Cybersecurity Competition, University of Makati (team Sudo RFAM)</li>
+  <li><b>Rank 16</b> · Packet Capture: Beneath the Network CTF by Packet Capture × CyberPH, Oct 2026 (2,229 points, 24 flags)</li>
+</ul>
+
 <!-- Badges -->
 <h3 align="left">🏆 Certifications & Badges</h3>
+<p align="left">Cisco Networking Academy. Click a badge to verify it on Credly.</p>
 <p align="left">
-  <!-- First Badge -->
-  <a href="https://www.credly.com/badges/65f3e82d-689d-466f-bca7-fa9765424b09/public_url" target="_blank">
-    <img src="https://images.credly.com/size/110x110/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" alt="Credly Badge" width="130" style="margin-right: 10px;" />
+  <!-- Ethical Hacker (Nov 2026) -->
+  <a href="https://www.credly.com/badges/52d8f30f-afae-4e74-a7ea-4e1c06f30418/public_url" target="_blank">
+    <img src="https://images.credly.com/images/242902b5-f527-42ad-865e-977c9e1b5b58/linkedin_thumb_image.png" alt="Cisco Ethical Hacker badge" title="Ethical Hacker · Nov 2026" width="130" style="margin-right: 10px;" />
   </a>
-  
-  <!-- Second Badge -->
+
+  <!-- Network Defense (Sep 2026) -->
+  <a href="https://www.credly.com/badges/d07738ad-b3b2-4d45-a142-817490cd6f48/public_url" target="_blank">
+    <img src="https://images.credly.com/images/51526f76-711b-4caf-b04d-27f89512b112/linkedin_thumb_NetworkDefense_v1_091721.png" alt="Cisco Network Defense badge" title="Network Defense · Sep 2026" width="130" style="margin-right: 10px;" />
+  </a>
+
+  <!-- Networking Basics (Sep 2026) -->
+  <a href="https://www.credly.com/badges/8d123417-e98a-4f36-926a-33ccab2fa49b/public_url" target="_blank">
+    <img src="https://images.credly.com/images/5bdd6a39-3e03-4444-9510-ecff80c9ce79/linkedin_thumb_image.png" alt="Cisco Networking Basics badge" title="Networking Basics · Sep 2026" width="130" style="margin-right: 10px;" />
+  </a>
+
+  <!-- Introduction to Cybersecurity (Aug 2026) -->
+  <a href="https://www.credly.com/badges/65f3e82d-689d-466f-bca7-fa9765424b09/public_url" target="_blank">
+    <img src="https://images.credly.com/size/110x110/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" alt="Cisco Introduction to Cybersecurity badge" title="Introduction to Cybersecurity · Aug 2026" width="130" style="margin-right: 10px;" />
+  </a>
+
+  <!-- Introduction to Packet Tracer (Aug 2026) -->
   <a href="https://www.credly.com/badges/db68446a-125b-43aa-836f-4bb1e7d74125/public_url" target="_blank">
-    <img src="https://images.credly.com/size/110x110/images/09b6d58c-763a-4b40-aea1-787d8f46bbcd/Intro2PT.png" alt="Credly Badge" width="130" />
+    <img src="https://images.credly.com/size/110x110/images/09b6d58c-763a-4b40-aea1-787d8f46bbcd/Intro2PT.png" alt="Cisco Introduction to Packet Tracer badge" title="Introduction to Packet Tracer · Aug 2026" width="130" />
   </a>
 </p>
+
+<p align="left">Also attended: CyberConvergence 2026 Cyber Defenders Summit (UMak CCIS × PICSPro).</p>
