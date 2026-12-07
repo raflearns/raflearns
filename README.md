@@ -1,47 +1,54 @@
-<div align="left">
-  <h1>Hi, I'm Rafael Jr. Canalda (RAF) 👋</h1>
-  <h3>Cybersecurity Student · CTF Player · Aspiring Security & Software Engineer</h3>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:0ea5e9&height=180&section=header&text=Rafael%20Jr.%20Canalda&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20Student%20%7C%20CTF%20Player%20%7C%20Developer&descSize=16&descAlignY=60" width="100%" alt="Header Banner"/>
+
+  <a href="https://github.com/raflearns"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Cybersecurity+%26+Network+Defense;CTF+Competitor+%40+Team+Sudo+RFAM;Python+%7C+Java+%7C+Linux+%7C+MySQL;Building+Practical+Security+Solutions" alt="Typing SVG"/></a>
 </div>
 
-> Tech enthusiast from the Philippines focused on **cybersecurity**, **network defense**, **data analytics**, and **software development**—continuously sharpening my skills through CTFs, hackathons, and hands-on projects.
-
----
-
-### 🛠️ Languages & Tools
-
-<p align="left">
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="40" height="40"/></a>&nbsp;&nbsp;
-  <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40"/></a>&nbsp;&nbsp;
-  <a href="https://www.java.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" title="Java" width="40" height="40"/></a>&nbsp;&nbsp;
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" title="MySQL" width="40" height="40"/></a>&nbsp;&nbsp;
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" width="40" height="40"/></a>&nbsp;&nbsp;
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" width="40" height="40"/></a>&nbsp;&nbsp;
-  <a href="https://www.lua.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/lua/lua-original.svg" alt="Lua" title="Lua" width="40" height="40"/></a>&nbsp;&nbsp;
-  <a href="https://www.microsoft.com/en-us/microsoft-365/excel" target="_blank" rel="noreferrer"><img src="https://img.icons8.com/color/48/microsoft-excel-2019--v1.png" alt="Microsoft Excel" title="Microsoft Excel" width="40" height="40"/></a>
+<p align="center">
+  Tech enthusiast from the Philippines focused on <b>cybersecurity</b>, <b>network defense</b>, <b>data analytics</b>, and <b>software development</b>—sharpening my craft through CTFs, hackathons, and hands-on builds.
 </p>
 
 ---
 
-### 🚀 Hackathon Participation
+### Tech Stack
 
-- **4th Annual IDOL Hackathon 2026** *(Meralco Power Academy)* — **Qualifier** · Team **RFAM** *(University of Makati)*
-  - **Project:** **BantAI (Bantay-AI)** — A hardware-agnostic multi-care AI vision and hazard prevention ecosystem that transforms standard Wi-Fi CCTVs using skeletal kinematic tracking and virtual hazard geofencing.
+<p align="center">
+  <img src="https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux"/>
+  <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python"/>
+  <img src="https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java"/>
+  <img src="https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/Lua-0D1117?style=for-the-badge&logo=lua&logoColor=2C2D72" alt="Lua"/>
+  <img src="https://img.shields.io/badge/Excel-0D1117?style=for-the-badge&logo=microsoftexcel&logoColor=217346" alt="Microsoft Excel"/>
+</p>
 
 ---
 
-### 🚩 CTF Competitions & Events
+### Hackathon Participation
 
-- **1st Runner-up** · *INFOTECH ’26 Cybersecurity Competition*, University of Makati *(Team Sudo RFAM)*
-- **Rank 16** · *Packet Capture: Beneath the Network CTF* by Packet Capture × CyberPH *(Oct 2026 · 2,229 pts, 24 flags)*
-- **Attendee** · *CyberConvergence 2026 Cyber Defenders Summit* *(UMak CCIS × PICSPro)*
+| Event | Status | Notes |
+| :--- | :--- | :--- |
+| **AWS × PJ Lhuillier Hackathon** | **Qualifier & Competitor** | First hackathon |
 
 ---
 
-### 🏆 Certifications & Badges
+### CTF Competitions & Events
+
+| Event | Placement / Role | Details |
+| :--- | :--- | :--- |
+| **INFOTECH ’26 Cybersecurity Competition** | **1st Runner-up** | University of Makati · Team Sudo RFAM |
+| **Packet Capture: Beneath the Network CTF** | **Rank 16** | Packet Capture × CyberPH · Oct 2026 (2,229 pts, 24 flags) |
+| **RAIJIN CTF** | **Rank 74** | Team practice |
+| **CyberConvergence 2026 Cyber Defenders Summit** | **Attendee** | UMak CCIS × PICSPro |
+
+---
+
+### Certifications & Badges
 
 *Cisco Networking Academy — click any badge to verify on Credly.*
 
-<p align="left">
+<p align="center">
   <a href="https://www.credly.com/badges/52d8f30f-afae-4e74-a7ea-4e1c06f30418/public_url" target="_blank" rel="noreferrer"><img src="https://images.credly.com/images/242902b5-f527-42ad-865e-977c9e1b5b58/image.png" alt="Cisco Ethical Hacker" title="Ethical Hacker · Nov 2026" width="110" height="110"/></a>&nbsp;&nbsp;
   <a href="https://www.credly.com/badges/d07738ad-b3b2-4d45-a142-817490cd6f48/public_url" target="_blank" rel="noreferrer"><img src="https://images.credly.com/images/51526f76-711b-4caf-b04d-27f89512b112/NetworkDefense_v1_091721.png" alt="Cisco Network Defense" title="Network Defense · Sep 2026" width="110" height="110"/></a>&nbsp;&nbsp;
   <a href="https://www.credly.com/badges/8d123417-e98a-4f36-926a-33ccab2fa49b/public_url" target="_blank" rel="noreferrer"><img src="https://images.credly.com/images/5bdd6a39-3e03-4444-9510-ecff80c9ce79/image.png" alt="Cisco Networking Basics" title="Networking Basics · Sep 2026" width="110" height="110"/></a>&nbsp;&nbsp;
@@ -51,18 +58,20 @@
 
 ---
 
-### 📊 GitHub Overview
+### GitHub Overview
 
-<p align="left">
+<p align="center">
   <a href="https://github.com/raflearns"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=raflearns&theme=radical" alt="RAF's Profile Summary"/></a>
 </p>
 
 ---
 
-### 📫 Connect with Me
+### Connect
 
-<p align="left">
+<p align="center">
   <a href="https://linkedin.com/in/raf-jrrc" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
   <a href="mailto:rafael.canaldajr@gmail.com" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>&nbsp;
   <a href="https://www.facebook.com/messages/t/9948815158493632" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Messenger-0084FF?style=for-the-badge&logo=messenger&logoColor=white" alt="Facebook Messenger"/></a>
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:0ea5e9&height=100&section=footer" width="100%" alt="Footer Banner"/>
